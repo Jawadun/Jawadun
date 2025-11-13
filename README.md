@@ -30,8 +30,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jawadun&show_icons=true&theme=radical" alt="Jawadun's GitHub stats" height="160px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jawadun&layout=compact&theme=radical" alt="Top Languages" height="160px" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jawadun&show_icons=true&theme=tokyonight" alt="Jawadun's GitHub stats" height="160px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jawadun&layout=compact&theme=tokyonight" alt="Top Languages" height="160px" />
 </p>
 
 ---
